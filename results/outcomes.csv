@@ -1,0 +1,15 @@
+scenario,algorithm,cause,n
+churn,Kademlia,deadline,5
+churn,Kademlia,offline,2183
+churn,Kademlia,ok,86562
+churn,Ping-pong,offline,2183
+churn,Ping-pong,ok,86565
+churn,Ping-pong,ttl,2
+shock,Kademlia,deadline,1
+shock,Kademlia,offline,431
+shock,Kademlia,ok,88318
+shock,Ping-pong,offline,431
+shock,Ping-pong,ok,88318
+shock,Ping-pong,ttl,1
+stable,Kademlia,ok,88750
+stable,Ping-pong,ok,88750
