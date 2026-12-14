@@ -1,0 +1,10 @@
+{
+  "variant": 40, "nodes": 1400, "failure_percent": 6, "requests": 17750,
+  "seeds": [401, 402, 403, 404, 405],
+  "duration_s": 600, "epoch_s": 5, "degree": 6, "link_ms": 4,
+  "key_bits": 160, "k": 20, "alpha": 3, "rpc_timeout_ms": 60,
+  "deadline_ms": 160, "ttl": 6, "probe_period_s": 60,
+  "churn_interval_s": 30, "churn_offline_s": [5, 10, 15, 20],
+  "shock_start_s": 300, "shock_return_min_s": 15, "shock_return_max_s": 90,
+  "recovery_margin_pp": 1.0, "recovery_windows": 2
+}
